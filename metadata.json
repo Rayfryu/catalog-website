@@ -1,0 +1,6 @@
+{
+  "name": "AksesApp",
+  "description": "Katalog toko aplikasi premium dengan pemesanan langsung via WhatsApp dan panel admin terproteksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
